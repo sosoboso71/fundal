@@ -1,0 +1,7 @@
+body, html {
+    background: transparent !important;
+}
+
+#main, .overlay-container {
+    background: transparent !important;
+}
